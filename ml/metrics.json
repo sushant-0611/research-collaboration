@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Predicted Review Score (1-10)",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.8982,
+  "mae": 0.44,
+  "rmse": 0.52,
+  "features": [
+    {
+      "name": "plagiarism_score",
+      "label": "Plagiarism Score",
+      "type": "number",
+      "min": 0,
+      "max": 100
+    }
+  ],
+  "importances": [
+    {
+      "name": "plagiarism_score",
+      "label": "Plagiarism Score",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
